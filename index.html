@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ryan Curran</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+
+    <style>
+        .dark-mode {
+            background-color: black;
+            color: white;
+        }
+
+        .dark-mode .navbar,
+        .dark-mode .navbar-brand,
+        .dark-mode .nav-link,
+        .dark-mode .card,
+        .dark-mode .list-group-item,
+        .dark-mode .accordion-item,
+        .dark-mode .accordion-button,
+        .dark-mode .modal-content,
+        .dark-mode .form-control {
+            background-color: dimgrey !important;
+            color: white;
+        }
+
+        .dark-mode .table {
+            --bs-table-color: white;
+            --bs-table-bg: transparent;
+            --bs-table-striped-color: white;
+            --bs-table-hover-color: white;
+        }
+
+        .dark-mode #themeToggle {
+            color: white !important;
+            border-color: white;
+        }
+
+        .dark-mode .text-muted {
+            color: white !important;
+        }
+    </style>
+</head>
+
+
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#hero">Ryan Curran</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#aboutMe">About me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#educationDetails">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#workexperience">Work Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skillsAndAchievements">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contactMe">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#interests">Interests</a>
+                    </li>
+                </ul>
+                <button id="themeToggle" type="button" class="btn btn-outline-secondary">Night mode</button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center text-md-end">
+                    <img src="PortfolioImage.jpg" class="img-fluid border border-2 rounded" alt="Photo of Ryan Curran">
+                </div>
+                <div class="col-md-8">
+                    <h1 class="fw-bold">Ryan Curran</h1>
+                    <p class="fw-semibold">Final Year Cloud Computing Student at TUD (Tallaght campus)</p>
+                    <p class="fw-normal">Currently undertaking my final year in cloud computing and looking for
+                        cloud-related (AWS, Azure, GCP) graduate roles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="aboutMe" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-semibold"> About me</h2>
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+
+                <div class="col">
+                    <h5><ins>Background</ins></h5>
+                    <p>I am a 23-year-old student from Dublin working part-time in B&Q alongside my studies. I have a
+                        passion for problem-solving and finding solutions in the IT field. For example, during my work
+                        placement, I managed user accounts, roles and permissions to control access to cloud resources
+                        on Azure.</p>
+                </div>
+                <div class="col">
+                    <h5><ins>Relevant Cloud Modules</ins></h5>
+                    <ul>
+                        <li><b>Private Cloud Architecture</b>: Virtualisation, Virtual networking, Cloud storage.</li>
+                        <li><b>Systems Operations & Developing on the Public Cloud</b>: Cloud operations, systems
+                            management, API deployment, serverless architecture on AWS platform.</li>
+                        <li><b>Architecting on the Public Cloud</b>: AWS Well-Architected Framework and AWS services.
+                        </li>
+                    </ul>
+
+                </div>
+                <div class="col">
+                    <h5><ins>Why I Chose Cloud Computing</ins></h5>
+                    <p>My path to Cloud Computing started in my third year of college, when my course changed from IT
+                        management to Cloud Computing. Even before this, I was interested in how cloud
+                        platforms deliver services such as management and storage to customers over the internet.
+                    </p>
+
+                </div>
+                <div class="col">
+                    <h5><ins>Roles I'm Looking For</ins></h5>
+                    <p>Looking to make an impact in the IT field with skills that I have obtained from college and work
+                        placement alongside learning from professionals in the field. Roles of interest include:
+                        <b>Cloud Support Engineer, Cloud Engineer and IT operations-related roles.</b>
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="educationDetails" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-semibold">Education</h2>
+
+            <div class="row mb-4">
+                <div class="col-md-8">
+                    <h5>Bachelor of Science (Honours) in <a
+                            href="https://www.tudublin.ie/study/undergraduate/courses/computing-with-it-management-tu865/">Cloud
+                            Computing</a>, Technological University Dublin</h5>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <p>September 2023 - May 2027 </p>
+                </div>
+            </div>
+            <h5 class="mb-3">Year 3 Results: <span class="badge bg-success">3.5 GPA</span></h5>
+            <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <thead class="table-success">
+                        <tr>
+                            <th scope="col"></th>
+                            <th scope="col">Subject</th>
+                            <th scope="col">Grade</th>
+                            <th scope="col">Credits</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">1</th>
+                            <td>Operating Systems</td>
+                            <td>A3</td>
+                            <td>5</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">2</th>
+                            <td>Big Data Technologies</td>
+                            <td>B1</td>
+                            <td>5</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">3</th>
+                            <td>Public Cloud Architecting</td>
+                            <td>B1</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">4</th>
+                            <td>Digital Transformation</td>
+                            <td>A1</td>
+                            <td>5</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">5</th>
+                            <td>Advanced Routing & Switching</td>
+                            <td>B1</td>
+                            <td>5</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">6</th>
+                            <td>Experimental Learning</td>
+                            <td>PS (Pass)</td>
+                            <td>30</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-semibold"> Projects</h2>
+
+            <div class="card-group">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Student Location Monitoring</h5>
+                        <p class="card-text"><small class="fw-semibold">2nd Year Project
+                            </small></p>
+                        <p class="card-text"> Tracked student movement
+                            events in rooms across all TUD college campus buildings by students. Events were tracked via
+                            a card swiping system e.g. student has entered or exited a room via swiping their card. </p>
+                        <p class="card-text"><small class="text-muted">Technologies used: Supabase, MQTT,
+                                JavaScript</small></p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Microsoft Azure Zero Trust Control Evaluation</h5>
+                        <p class="card-text"><small class="fw-semibold">4th Year Project (In progress)
+                            </small></p>
+                        <p class="card-text"> How effectively can Microsoft Azure Zero Trust controls
+                            prevent, detect and respond to unauthorised access attempts by remote employees and
+                            contractors under different security scenarios? </p>
+                        <p class="card-text"><small class="text-muted">Technologies used: Microsoft Azure, Microsoft
+                                Sentinel, Microsoft Intune</small></p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="workexperience" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-semibold mb-4"> Work Experience</h2>
+
+            <div class="accordion accordion-flush" id="accordionFlushExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingOne">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                            <b>Department of Agriculture, Food and the Marine - Cloud Platform Team (January 2026 -
+                                August 2026)</b>
+                        </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne">
+                        <div class="accordion-body">Supported day-to-day cloud operations, device management and user
+                            access. <ul>
+
+                                <li>Managed device compliance in Microsoft Intune (Mobile Device Management (MDM),
+                                    configuration profiles,
+                                    compliance policies)</li>
+                                <li>Created and managed user accounts, roles and permissions in Azure to control access
+                                    to cloud resources</li>
+                                <li>Gathered business requirements from users to support a team project
+                                </li>
+                                <li>Built and configured a Microsoft Foundry project and deployed an AI agent</li>
+                                <li>Provided weekly help desk support: Logging and tracking tickets and
+                                    escalating them to the right teams in the department</li>
+                                <li>Supported Ireland's EU Presidency by enrolling and deploying mobile devices
+                                    with Samsung Knox and Intune, migrating user
+                                    data, and setting up Multi-Factor Authentication (MFA) with Microsoft Authenticator
+                                    on
+                                    site.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                            <b>B&Q - Customer Advisor (Current)</b>
+                        </button>
+                    </h2>
+                    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo">
+                        <div class="accordion-body">Customer-facing role in a busy retail store,
+                            for nearly 3 years before my work placement. I returned to B&Q after the placement,
+                            alongside full-time study.
+                            <ul>
+
+                                <li>Resolving customer issues and queries quickly and calmly on a day-to-day basis,
+                                    often under pressure.</li>
+                                <li>Meeting sales targets through my strong product knowledge and proactive approach.
+                                </li>
+                                <li>Working closely with my team to manage multiple tasks during peak periods of the
+                                    year.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skillsAndAchievements" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-semibold mb-4">Skills and Achievements</h2>
+
+            <h4 class="mt-4 mb-3">Skills</h4>
+            <ul class="list-group">
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Microsoft Azure
+                    <span class="badge text-bg-success rounded-pill">Work Placement</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Microsoft Intune
+                    <span class="badge text-bg-success rounded-pill">Work Placement</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Help Desk Support
+                    <span class="badge text-bg-success rounded-pill">Work Placement</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Linux
+                    <span class="badge text-bg-info rounded-pill">College</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Networking
+                    <span class="badge text-bg-info rounded-pill">College</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    AWS
+                    <span class="badge text-bg-info rounded-pill">College</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Customer Service
+                    <span class="badge text-bg-warning rounded-pill">B&Q</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Communication
+                    <span class="badge text-bg-warning rounded-pill">B&Q</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Problem Solving
+                    <span class="badge text-bg-warning rounded-pill">B&Q</span>
+                </li>
+
+            </ul>
+
+            <h4 class="mt-4 mb-3">Achievements</h4>
+            <div class="alert alert-success">
+                <b>CompTIA A+</b> - Certified. <a
+                    href="https://www.credly.com/badges/98e25082-5832-4131-bf98-6ff43ced6e84/linked_in_profile"
+                    class="alert-link">Show credential</a>
+            </div>
+            <div class="alert alert-success">
+                <b>Microsoft Azure Fundamentals (AZ-900)</b> - Certified. <a
+                    href="https://www.credly.com/badges/d46126dc-73b8-4151-ba7d-95ed91de97cb/linked_in_profile"
+                    class="alert-link">Show credential</a>
+            </div>
+               <div class="alert alert-success">
+                <b>AWS Academy Graduate - Cloud Architecting</b> - Training Badge <a
+                    href="https://www.credly.com/badges/3ebbcd9a-9c61-4893-b9b7-05a005974316"
+                    class="alert-link">Show credential</a>
+            </div>
+            <div class="alert alert-warning">
+                <b>B&Q</b> - Awarded Employee of the Month (August 2023) and Star Performer (September 2025).
+            </div>
+        </div>
+    </section>
+
+    <section id="contactMe" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-semibold mb-4">Contact Details</h2>
+
+            <div class="row g-4 align-items-start">
+
+                <div class="col-md-5">
+                    <h3 class="fs-5">Let's connect</h3>
+
+                    <ul class="list-unstyled">
+
+                        <li><b>Based in Dublin, Ireland</b></li>
+                        <li><b>Email:</b> <a href="mailto:ryancurran010@gmail.com">ryancurran010@gmail.com</a></li>
+                        <li><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/rc-ryan-curran/">View my LinkedIn
+                                profile</a></li>
+                    </ul>
+
+                    <button type="button" class="btn btn-outline-primary mt-3" data-bs-toggle="modal"
+                        data-bs-target="#exampleModal">
+                        Contact Me!
+                    </button>
+                </div>
+
+                <div class="col-md-7">
+                    <div class="card">
+                        <div class="card-header fw-semibold">Send me a message</div>
+                        <div class="card-body">
+                            <form id="contactMeForm" novalidate>
+
+                                <div class="form-floating mb-3">
+                                    <input type="text" class="form-control" id="NamefloatingInput"
+                                        placeholder="Your full name">
+                                    <label for="NamefloatingInput">Name <span class="text-danger">*</span></label>
+                                    <div class="invalid-feedback">Please enter your name</div>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <input type="email" class="form-control" id="EmailfloatingInput"
+                                        placeholder="name@gmail.com">
+                                    <label for="EmailfloatingInput">Email address <span
+                                            class="text-danger">*</span></label>
+                                    <div class="invalid-feedback">Please enter a valid email, e.g. name@gmail.com.</div>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <textarea class="form-control" placeholder="Your message" id="messageFloatingInput"
+                                        style="height: 110px"></textarea>
+                                    <label for="messageFloatingInput">Write a message to Ryan Curran <span
+                                            class="text-danger">*</span></label>
+                                    <div class="invalid-feedback"> Please write a message before clicking send
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary" id="sendMessageButton">Send
+                                    message</button>
+                            </form>
+                            <div class="alert alert-success d-none mt-3" id="messageSuccessful"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">Contact details</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <ul class="list-unstyled">
+
+                                <li><b>Email:</b> <a href="mailto:ryancurran010@gmail.com">ryancurran010@gmail.com</a>
+                                </li>
+                                <li><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/rc-ryan-curran/">View my
+                                        LinkedIn
+                                        profile</a></li>
+                            </ul>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interests" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-semibold mb-4">Interests</h2>
+
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item"><b>Basketball:</b> Playing regularly, which builds teamwork and communication. </li>
+                <li class="list-group-item"><b>Gym:</b> Training every week, building consistency and work ethic. </li>
+                <li class="list-group-item"><b>Travelling:</b> Exploring the world and different cultures.</li>
+                <li class="list-group-item"><b>Certifications:</b> Certified in CompTIA A+, Azure and AWS. Currently working towards my next cloud certification.</li>
+            </ul>
+        </div>
+    </section>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+                crossorigin="anonymous"></script>
+
+
+            <script>
+                const form = document.getElementById("contactMeForm");
+                const userNameInput = document.getElementById("NamefloatingInput");
+                const userEmailInput = document.getElementById("EmailfloatingInput");
+                const userMessageInput = document.getElementById("messageFloatingInput");
+                const userSendButton = document.getElementById("sendMessageButton");
+                const userSuccessMessage = document.getElementById("messageSuccessful");
+
+                function isUserNameValid() {
+                    return userNameInput.value.trim() !== "";
+                }
+
+
+                function isUserEmailValid() {
+                    return userEmailInput.value.includes("@");
+                }
+
+
+                function isUserMessageValid() {
+                    return userMessageInput.value.trim() !== "";
+                }
+
+                function showUserResult(input, isValid) {
+                    input.classList.toggle("is-invalid", !isValid);
+                    input.classList.toggle("is-valid", isValid);
+                }
+
+                form.addEventListener("submit", (submitevent) => {
+                    submitevent.preventDefault();
+
+                    const isNameCorrect = isUserNameValid();
+                    const isEmailCorrect = isUserEmailValid();
+                    const isMessageCorrect = isUserMessageValid();
+
+                    showUserResult(userNameInput, isNameCorrect);
+                    showUserResult(userEmailInput, isEmailCorrect);
+                    showUserResult(userMessageInput, isMessageCorrect);
+
+                    if (isNameCorrect && isEmailCorrect && isMessageCorrect) {
+                        userSuccessMessage.textContent = `Thank you, ${userNameInput.value.trim()}! Your message has been sent!`
+                        userSuccessMessage.classList.remove("d-none");
+                        form.reset();
+                    }
+                });
+
+                const themeToggle = document.getElementById("themeToggle");
+
+                themeToggle.addEventListener("click", () => {
+                    document.body.classList.toggle("dark-mode");
+
+                });
+            </script>
+</body>
+
+</html>
