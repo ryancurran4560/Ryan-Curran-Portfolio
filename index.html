@@ -215,7 +215,7 @@
         </div>
     </section>
 
-    <section id="projects" class="py-5 bg-light">
+    <section id="projects" class="py-5">
         <div class="container">
             <h2 class="text-center fw-semibold"> Projects</h2>
 
@@ -311,7 +311,7 @@
         </div>
     </section>
 
-    <section id="skillsAndAchievements" class="py-5 bg-light">
+    <section id="skillsAndAchievements" class="py-5">
         <div class="container">
             <h2 class="text-center fw-semibold mb-4">Skills and Achievements</h2>
 
@@ -463,7 +463,7 @@
         </div>
     </section>
 
-    <section id="interests" class="py-5 bg-light">
+    <section id="interests" class="py-5">
         <div class="container">
             <h2 class="text-center fw-semibold mb-4">Interests</h2>
 
@@ -487,7 +487,6 @@
         const userNameInput = document.getElementById("NamefloatingInput");
         const userEmailInput = document.getElementById("EmailfloatingInput");
         const userMessageInput = document.getElementById("messageFloatingInput");
-        const userSendButton = document.getElementById("sendMessageButton");
         const userSuccessMessage = document.getElementById("messageSuccessful");
 
         function isUserNameValid() {
@@ -521,7 +520,7 @@
             showUserResult(userMessageInput, isMessageCorrect);
 
             if (isNameCorrect && isEmailCorrect && isMessageCorrect) {
-                userSuccessMessage.textContent = `Thank you, ${userNameInput.value.trim()}! Your message has been sent!`
+                userSuccessMessage.textContent = `Thank you, ${userNameInput.value.trim()}! Your message has been sent!`;
                 userSuccessMessage.classList.remove("d-none");
                 form.reset();
             }
